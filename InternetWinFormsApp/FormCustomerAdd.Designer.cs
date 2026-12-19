@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
+            buttonSave = new Button();
             textBoxlastname = new TextBox();
             labellastname = new Label();
             labelfirstname = new Label();
@@ -38,24 +38,25 @@
             labelemail = new Label();
             textBoxemail = new TextBox();
             labeladdress = new Label();
-            textBoxaddress = new TextBox();
+            textboxaddress = new TextBox();
             labelbirthdate = new Label();
-            textBoxbirthdate = new TextBox();
             labelpasswordhash = new Label();
             textBoxpasswordhash = new TextBox();
             labellogin = new Label();
             textBoxlogin = new TextBox();
-            button2 = new Button();
+            buttonCancel = new Button();
+            textBoxbirthdate = new TextBox();
             SuspendLayout();
             // 
-            // button1
+            // buttonSave
             // 
-            button1.Location = new Point(25, 361);
-            button1.Name = "button1";
-            button1.Size = new Size(74, 32);
-            button1.TabIndex = 1;
-            button1.Text = "Сохранить";
-            button1.UseVisualStyleBackColor = true;
+            buttonSave.Location = new Point(25, 361);
+            buttonSave.Name = "buttonSave";
+            buttonSave.Size = new Size(74, 32);
+            buttonSave.TabIndex = 1;
+            buttonSave.Text = "Сохранить";
+            buttonSave.UseVisualStyleBackColor = true;
+            buttonSave.Click += buttonSave_Click;
             // 
             // textBoxlastname
             // 
@@ -63,6 +64,7 @@
             textBoxlastname.Name = "textBoxlastname";
             textBoxlastname.Size = new Size(154, 23);
             textBoxlastname.TabIndex = 2;
+            textBoxlastname.TextChanged += textBoxlastname_TextChanged;
             // 
             // labellastname
             // 
@@ -133,10 +135,10 @@
             // 
             // textBoxaddress
             // 
-            textBoxaddress.Location = new Point(119, 194);
-            textBoxaddress.Name = "textBoxaddress";
-            textBoxaddress.Size = new Size(154, 23);
-            textBoxaddress.TabIndex = 10;
+            textboxaddress.Location = new Point(119, 194);
+            textboxaddress.Name = "textBoxaddress";
+            textboxaddress.Size = new Size(154, 23);
+            textboxaddress.TabIndex = 10;
             // 
             // labelbirthdate
             // 
@@ -146,13 +148,6 @@
             labelbirthdate.Size = new Size(90, 15);
             labelbirthdate.TabIndex = 9;
             labelbirthdate.Text = "Дата рождения";
-            // 
-            // textBoxbirthdate
-            // 
-            textBoxbirthdate.Location = new Point(119, 154);
-            textBoxbirthdate.Name = "textBoxbirthdate";
-            textBoxbirthdate.Size = new Size(154, 23);
-            textBoxbirthdate.TabIndex = 8;
             // 
             // labelpasswordhash
             // 
@@ -169,6 +164,7 @@
             textBoxpasswordhash.Name = "textBoxpasswordhash";
             textBoxpasswordhash.Size = new Size(154, 23);
             textBoxpasswordhash.TabIndex = 16;
+            textBoxpasswordhash.TextChanged += textBoxpasswordhash_TextChanged;
             // 
             // labellogin
             // 
@@ -186,21 +182,31 @@
             textBoxlogin.Size = new Size(154, 23);
             textBoxlogin.TabIndex = 14;
             // 
-            // button2
+            // buttonCancel
             // 
-            button2.Location = new Point(119, 361);
-            button2.Name = "button2";
-            button2.Size = new Size(69, 32);
-            button2.TabIndex = 18;
-            button2.Text = "Отмена";
-            button2.UseVisualStyleBackColor = true;
+            buttonCancel.Location = new Point(119, 361);
+            buttonCancel.Name = "buttonCancel";
+            buttonCancel.Size = new Size(69, 32);
+            buttonCancel.TabIndex = 18;
+            buttonCancel.Text = "Отмена";
+            buttonCancel.UseVisualStyleBackColor = true;
+            buttonCancel.Click += buttonCancel_Click;
+            // 
+            // textBoxbirthdate
+            // 
+            textBoxbirthdate.Location = new Point(119, 154);
+            textBoxbirthdate.Name = "textBoxbirthdate";
+            textBoxbirthdate.Size = new Size(154, 23);
+            textBoxbirthdate.TabIndex = 19;
+            textBoxbirthdate.TextChanged += textBoxbirthdate_TextChanged_1;
             // 
             // FormCustomerAdd
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(299, 407);
-            Controls.Add(button2);
+            Controls.Add(textBoxbirthdate);
+            Controls.Add(buttonCancel);
             Controls.Add(labelpasswordhash);
             Controls.Add(textBoxpasswordhash);
             Controls.Add(labellogin);
@@ -208,16 +214,15 @@
             Controls.Add(labelemail);
             Controls.Add(textBoxemail);
             Controls.Add(labeladdress);
-            Controls.Add(textBoxaddress);
+            Controls.Add(textboxaddress);
             Controls.Add(labelbirthdate);
-            Controls.Add(textBoxbirthdate);
             Controls.Add(labelmiddlename);
             Controls.Add(textBoxmiddlename);
             Controls.Add(labelfirstname);
             Controls.Add(textBoxfirstname);
             Controls.Add(labellastname);
             Controls.Add(textBoxlastname);
-            Controls.Add(button1);
+            Controls.Add(buttonSave);
             Name = "FormCustomerAdd";
             Text = "Добавление покупателя";
             Load += FormCustomerAdd_Load;
@@ -227,7 +232,7 @@
 
         #endregion
 
-        private Button button1;
+        private Button buttonSave;
         private TextBox textBoxlastname;
         private Label labellastname;
         private Label labelfirstname;
@@ -237,13 +242,13 @@
         private Label labelemail;
         private TextBox textBoxemail;
         private Label labeladdress;
-        private TextBox textBoxaddress;
+        private TextBox textboxaddress;
         private Label labelbirthdate;
-        private TextBox textBoxbirthdate;
         private Label labelpasswordhash;
         private TextBox textBoxpasswordhash;
         private Label labellogin;
         private TextBox textBoxlogin;
-        private Button button2;
+        private Button buttonCancel;
+        private TextBox textBoxbirthdate;
     }
 }

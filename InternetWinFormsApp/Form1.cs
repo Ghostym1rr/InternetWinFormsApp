@@ -1,25 +1,33 @@
 using InternetWinFormsApp.data;
+using Microsoft.EntityFrameworkCore;
+using SQLitePCL;
 
 namespace InternetWinFormsApp
 {
     public partial class Form1 : Form
     {
+        private InternetContext _context;
+        
         public Form1()
         {
             InitializeComponent();
+            _context = new InternetContext();
             CustomerCrud();
             EmployeeCrud();
             OrderCrud();
             ProductCrud();
             OrderitemCrud();
+            LoadCustomer();
+            
 
-            using var context = new InternetContext();
-            var customers = context.customers.ToList();
-            customerBindingSource1.DataSource = customers;
-            using var context1 = new InternetContext();
-            var employee = context.employees.ToList();
+            var employee = _context.employees.ToList();
             employeeBindingSource.DataSource = employee;
 
+        }
+        private void LoadCustomer()
+        {
+            var customers = _context.customers.ToList();
+            customerBindingSource1.DataSource = customers;
         }
 
         public void CustomerCrud()
@@ -87,7 +95,14 @@ namespace InternetWinFormsApp
         private void buttonadd_Click(object sender, EventArgs e)
         {
             var form = new FormCustomerAdd();
-            form.Show();
+            form.ShowDialog();
+
+            LoadCustomer();
+
+        }
+        ~Form1()
+        {
+            _context.Dispose();
         }
 
         private void Form1_Load(object sender, EventArgs e)
@@ -100,9 +115,20 @@ namespace InternetWinFormsApp
 
         }
 
-        private void дляАдминистрацииToolStripMenuItem_Click(object sender, EventArgs e)
+        private void buttonSearch_Click(object sender, EventArgs e)
         {
 
+            var query = _context.customers.AsQueryable();
+            if (!string.IsNullOrWhiteSpace(textBoxLastname.Text))
+            {
+                query = query.Where(x => x.last_name ==  textBoxLastname.Text);
+            }
+            if (!string.IsNullOrWhiteSpace(textBoxFirstname.Text))
+            {
+                query = query.Where(x => x.first_name == textBoxFirstname.Text);
+            }
+            var customers = query.ToList();
+            customerBindingSource1.DataSource = customers;
         }
     }
 }

@@ -35,26 +35,15 @@
             справкаToolStripMenuItem = new ToolStripMenuItem();
             оПрограммеToolStripMenuItem = new ToolStripMenuItem();
             dataGridViewCustomer = new DataGridView();
-            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            lastnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            firstnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            middlenameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            birthdateDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            addressDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            emailDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            loginDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            passwordhashDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            Column1 = new DataGridViewLinkColumn();
-            Удалить = new DataGridViewButtonColumn();
             customerBindingSource1 = new BindingSource(components);
             customerBindingSource = new BindingSource(components);
             buttonadd = new Button();
             label1 = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
+            textBoxLastname = new TextBox();
+            textBoxFirstname = new TextBox();
             label2 = new Label();
             groupBox1 = new GroupBox();
-            button1 = new Button();
+            buttonSearch = new Button();
             tabpage = new TabControl();
             tabPageCustomer = new TabPage();
             tabPageEmployee = new TabPage();
@@ -132,6 +121,17 @@
             Column6 = new DataGridViewLinkColumn();
             Column7 = new DataGridViewButtonColumn();
             orderitemBindingSource = new BindingSource(components);
+            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            lastnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            firstnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            middlenameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            birthdateDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            addressDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            emailDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            loginDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            passwordhashDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            Column1 = new DataGridViewLinkColumn();
+            Удалить = new DataGridViewButtonColumn();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewCustomer).BeginInit();
             ((System.ComponentModel.ISupportInitialize)customerBindingSource1).BeginInit();
@@ -207,78 +207,6 @@
             dataGridViewCustomer.TabIndex = 10;
             dataGridViewCustomer.CellContentClick += dataGridView1_CellContentClick;
             // 
-            // idDataGridViewTextBoxColumn
-            // 
-            idDataGridViewTextBoxColumn.DataPropertyName = "id";
-            idDataGridViewTextBoxColumn.HeaderText = "id";
-            idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
-            // 
-            // lastnameDataGridViewTextBoxColumn
-            // 
-            lastnameDataGridViewTextBoxColumn.DataPropertyName = "last_name";
-            lastnameDataGridViewTextBoxColumn.HeaderText = "Фамилия";
-            lastnameDataGridViewTextBoxColumn.Name = "lastnameDataGridViewTextBoxColumn";
-            // 
-            // firstnameDataGridViewTextBoxColumn
-            // 
-            firstnameDataGridViewTextBoxColumn.DataPropertyName = "first_name";
-            firstnameDataGridViewTextBoxColumn.HeaderText = "Имя";
-            firstnameDataGridViewTextBoxColumn.Name = "firstnameDataGridViewTextBoxColumn";
-            // 
-            // middlenameDataGridViewTextBoxColumn
-            // 
-            middlenameDataGridViewTextBoxColumn.DataPropertyName = "middle_name";
-            middlenameDataGridViewTextBoxColumn.HeaderText = "Отчество";
-            middlenameDataGridViewTextBoxColumn.Name = "middlenameDataGridViewTextBoxColumn";
-            // 
-            // birthdateDataGridViewTextBoxColumn
-            // 
-            birthdateDataGridViewTextBoxColumn.DataPropertyName = "birthdate";
-            birthdateDataGridViewTextBoxColumn.HeaderText = "Дата рождения";
-            birthdateDataGridViewTextBoxColumn.Name = "birthdateDataGridViewTextBoxColumn";
-            // 
-            // addressDataGridViewTextBoxColumn
-            // 
-            addressDataGridViewTextBoxColumn.DataPropertyName = "address";
-            addressDataGridViewTextBoxColumn.HeaderText = "Адрес";
-            addressDataGridViewTextBoxColumn.Name = "addressDataGridViewTextBoxColumn";
-            // 
-            // emailDataGridViewTextBoxColumn
-            // 
-            emailDataGridViewTextBoxColumn.DataPropertyName = "email";
-            emailDataGridViewTextBoxColumn.HeaderText = "Почта";
-            emailDataGridViewTextBoxColumn.Name = "emailDataGridViewTextBoxColumn";
-            // 
-            // loginDataGridViewTextBoxColumn
-            // 
-            loginDataGridViewTextBoxColumn.DataPropertyName = "login";
-            loginDataGridViewTextBoxColumn.HeaderText = "Логин";
-            loginDataGridViewTextBoxColumn.Name = "loginDataGridViewTextBoxColumn";
-            // 
-            // passwordhashDataGridViewTextBoxColumn
-            // 
-            passwordhashDataGridViewTextBoxColumn.DataPropertyName = "password_hash";
-            passwordhashDataGridViewTextBoxColumn.HeaderText = "Пароль";
-            passwordhashDataGridViewTextBoxColumn.Name = "passwordhashDataGridViewTextBoxColumn";
-            // 
-            // Column1
-            // 
-            Column1.DataPropertyName = "id";
-            Column1.HeaderText = "Редактировать";
-            Column1.Name = "Column1";
-            Column1.Resizable = DataGridViewTriState.True;
-            Column1.SortMode = DataGridViewColumnSortMode.Automatic;
-            Column1.Text = "Редактировать";
-            Column1.UseColumnTextForLinkValue = true;
-            // 
-            // Удалить
-            // 
-            Удалить.DataPropertyName = "id";
-            Удалить.HeaderText = "Удалить";
-            Удалить.Name = "Удалить";
-            Удалить.Text = "Удалить";
-            Удалить.UseColumnTextForButtonValue = true;
-            // 
             // customerBindingSource1
             // 
             customerBindingSource1.DataSource = typeof(data.Customer);
@@ -306,19 +234,19 @@
             label1.TabIndex = 12;
             label1.Text = "Фамилия";
             // 
-            // textBox1
+            // textBoxLastname
             // 
-            textBox1.Location = new Point(15, 57);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(105, 23);
-            textBox1.TabIndex = 13;
+            textBoxLastname.Location = new Point(15, 57);
+            textBoxLastname.Name = "textBoxLastname";
+            textBoxLastname.Size = new Size(105, 23);
+            textBoxLastname.TabIndex = 13;
             // 
-            // textBox2
+            // textBoxFirstname
             // 
-            textBox2.Location = new Point(15, 128);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(105, 23);
-            textBox2.TabIndex = 15;
+            textBoxFirstname.Location = new Point(15, 128);
+            textBoxFirstname.Name = "textBoxFirstname";
+            textBoxFirstname.Size = new Size(105, 23);
+            textBoxFirstname.TabIndex = 15;
             // 
             // label2
             // 
@@ -332,9 +260,9 @@
             // 
             // groupBox1
             // 
-            groupBox1.Controls.Add(textBox2);
+            groupBox1.Controls.Add(textBoxFirstname);
             groupBox1.Controls.Add(label2);
-            groupBox1.Controls.Add(textBox1);
+            groupBox1.Controls.Add(textBoxLastname);
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(1046, 3);
             groupBox1.Name = "groupBox1";
@@ -343,14 +271,15 @@
             groupBox1.TabStop = false;
             groupBox1.Text = "Поиск покупателя";
             // 
-            // button1
+            // buttonSearch
             // 
-            button1.Location = new Point(1046, 191);
-            button1.Name = "button1";
-            button1.Size = new Size(196, 30);
-            button1.TabIndex = 17;
-            button1.Text = "Найти";
-            button1.UseVisualStyleBackColor = true;
+            buttonSearch.Location = new Point(1046, 191);
+            buttonSearch.Name = "buttonSearch";
+            buttonSearch.Size = new Size(196, 30);
+            buttonSearch.TabIndex = 17;
+            buttonSearch.Text = "Найти";
+            buttonSearch.UseVisualStyleBackColor = true;
+            buttonSearch.Click += buttonSearch_Click;
             // 
             // tabpage
             // 
@@ -370,7 +299,7 @@
             // tabPageCustomer
             // 
             tabPageCustomer.Controls.Add(dataGridViewCustomer);
-            tabPageCustomer.Controls.Add(button1);
+            tabPageCustomer.Controls.Add(buttonSearch);
             tabPageCustomer.Controls.Add(buttonadd);
             tabPageCustomer.Controls.Add(groupBox1);
             tabPageCustomer.Location = new Point(4, 24);
@@ -973,6 +902,87 @@
             // 
             orderitemBindingSource.DataSource = typeof(data.Orderitem);
             // 
+            // idDataGridViewTextBoxColumn
+            // 
+            idDataGridViewTextBoxColumn.DataPropertyName = "id";
+            idDataGridViewTextBoxColumn.HeaderText = "id";
+            idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
+            idDataGridViewTextBoxColumn.Width = 30;
+            // 
+            // lastnameDataGridViewTextBoxColumn
+            // 
+            lastnameDataGridViewTextBoxColumn.DataPropertyName = "last_name";
+            lastnameDataGridViewTextBoxColumn.FillWeight = 80F;
+            lastnameDataGridViewTextBoxColumn.HeaderText = "Фамилия";
+            lastnameDataGridViewTextBoxColumn.Name = "lastnameDataGridViewTextBoxColumn";
+            // 
+            // firstnameDataGridViewTextBoxColumn
+            // 
+            firstnameDataGridViewTextBoxColumn.DataPropertyName = "first_name";
+            firstnameDataGridViewTextBoxColumn.HeaderText = "Имя";
+            firstnameDataGridViewTextBoxColumn.Name = "firstnameDataGridViewTextBoxColumn";
+            firstnameDataGridViewTextBoxColumn.Width = 60;
+            // 
+            // middlenameDataGridViewTextBoxColumn
+            // 
+            middlenameDataGridViewTextBoxColumn.DataPropertyName = "middle_name";
+            middlenameDataGridViewTextBoxColumn.FillWeight = 80F;
+            middlenameDataGridViewTextBoxColumn.HeaderText = "Отчество";
+            middlenameDataGridViewTextBoxColumn.Name = "middlenameDataGridViewTextBoxColumn";
+            // 
+            // birthdateDataGridViewTextBoxColumn
+            // 
+            birthdateDataGridViewTextBoxColumn.DataPropertyName = "birthdate";
+            birthdateDataGridViewTextBoxColumn.FillWeight = 120F;
+            birthdateDataGridViewTextBoxColumn.HeaderText = "Дата рождения";
+            birthdateDataGridViewTextBoxColumn.Name = "birthdateDataGridViewTextBoxColumn";
+            // 
+            // addressDataGridViewTextBoxColumn
+            // 
+            addressDataGridViewTextBoxColumn.DataPropertyName = "address";
+            addressDataGridViewTextBoxColumn.FillWeight = 60F;
+            addressDataGridViewTextBoxColumn.HeaderText = "Адрес";
+            addressDataGridViewTextBoxColumn.Name = "addressDataGridViewTextBoxColumn";
+            // 
+            // emailDataGridViewTextBoxColumn
+            // 
+            emailDataGridViewTextBoxColumn.DataPropertyName = "email";
+            emailDataGridViewTextBoxColumn.FillWeight = 60F;
+            emailDataGridViewTextBoxColumn.HeaderText = "Почта";
+            emailDataGridViewTextBoxColumn.Name = "emailDataGridViewTextBoxColumn";
+            // 
+            // loginDataGridViewTextBoxColumn
+            // 
+            loginDataGridViewTextBoxColumn.DataPropertyName = "login";
+            loginDataGridViewTextBoxColumn.FillWeight = 60F;
+            loginDataGridViewTextBoxColumn.HeaderText = "Логин";
+            loginDataGridViewTextBoxColumn.Name = "loginDataGridViewTextBoxColumn";
+            // 
+            // passwordhashDataGridViewTextBoxColumn
+            // 
+            passwordhashDataGridViewTextBoxColumn.DataPropertyName = "password_hash";
+            passwordhashDataGridViewTextBoxColumn.FillWeight = 60F;
+            passwordhashDataGridViewTextBoxColumn.HeaderText = "Пароль";
+            passwordhashDataGridViewTextBoxColumn.Name = "passwordhashDataGridViewTextBoxColumn";
+            // 
+            // Column1
+            // 
+            Column1.DataPropertyName = "id";
+            Column1.HeaderText = "Редактировать";
+            Column1.Name = "Column1";
+            Column1.Resizable = DataGridViewTriState.True;
+            Column1.SortMode = DataGridViewColumnSortMode.Automatic;
+            Column1.Text = "Редактировать";
+            Column1.UseColumnTextForLinkValue = true;
+            // 
+            // Удалить
+            // 
+            Удалить.DataPropertyName = "id";
+            Удалить.HeaderText = "Удалить";
+            Удалить.Name = "Удалить";
+            Удалить.Text = "Удалить";
+            Удалить.UseColumnTextForButtonValue = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -1028,11 +1038,11 @@
         private Button buttonadd;
         private BindingSource customerBindingSource1;
         private Label label1;
-        private TextBox textBox1;
-        private TextBox textBox2;
+        private TextBox textBoxLastname;
+        private TextBox textBoxFirstname;
         private Label label2;
         private GroupBox groupBox1;
-        private Button button1;
+        private Button buttonSearch;
         private TabControl tabpage;
         private TabPage tabPageCustomer;
         private TabPage tabPageEmployee;
@@ -1075,17 +1085,6 @@
         private Label label9;
         private TextBox textBox10;
         private Label label10;
-        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn lastnameDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn firstnameDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn middlenameDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn birthdateDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn addressDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn emailDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn loginDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn passwordhashDataGridViewTextBoxColumn;
-        private DataGridViewLinkColumn Column1;
-        private DataGridViewButtonColumn Удалить;
         private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn lastnameDataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn firstnameDataGridViewTextBoxColumn1;
@@ -1121,5 +1120,16 @@
         private DataGridViewTextBoxColumn createdatDataGridViewTextBoxColumn;
         private DataGridViewLinkColumn Column8;
         private DataGridViewButtonColumn Column9;
+        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn lastnameDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn firstnameDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn middlenameDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn birthdateDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn addressDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn emailDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn loginDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn passwordhashDataGridViewTextBoxColumn;
+        private DataGridViewLinkColumn Column1;
+        private DataGridViewButtonColumn Удалить;
     }
 }
