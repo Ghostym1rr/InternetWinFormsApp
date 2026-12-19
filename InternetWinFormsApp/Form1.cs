@@ -13,74 +13,18 @@ namespace InternetWinFormsApp
             ProductCrud();
             OrderitemCrud();
 
-            var customers = new List<Customer>()
-            {
-                new Customer
-                {
-                    id = 1,
-                    last_name = "Иванов",
-                    first_name = "Иван",
-                    middle_name = "Иванович",
-                    birthdate = new DateTime(1990,5,12),
-                    address = "г. Москва, ул. Ленина, 1",
-                    email = "ivanov@mail.ru",
-                    login = "ivanov",
-                    password_hash = "hash1"
-                },
-                new Customer
-                {
-                    id = 2,
-                    last_name = "Петрова",
-                    first_name = "Анна",
-                    middle_name = "Сергеевна",
-                    birthdate = new DateTime(1995,11,3),
-                    address = "г. СПб, Невский пр., 10",
-                    email = "petrova@mail.ru",
-                    login = "petrova",
-                    password_hash = "hash2"
-                }
-            };
-            dataGridViewCustomer.DataSource = customers;
+            using var context = new InternetContext();
+            var customers = context.customers.ToList();
+            customerBindingSource1.DataSource = customers;
+            using var context1 = new InternetContext();
+            var employee = context.employees.ToList();
+            employeeBindingSource.DataSource = employee;
 
         }
 
         public void CustomerCrud()
         {
-            using (var context = new InternetContext())
-            {
-                var customer = new Customer
-                {
-                    last_name = "Петров",
-                    first_name = "Андрей",
-                    middle_name = "Владимирович",
-                    birthdate = new DateTime(1992, 8, 15),
-                    address = "г. Москва, ул. Пушкина, д. 15",
-                    email = "petrov@mail.ru",
-                    login = "petrov_a",
-                    password_hash = "hash123"
 
-                };
-                context.customers.Add(customer);
-                context.SaveChanges();
-            }
-            using (var context = new InternetContext())
-            {
-                var customer = context.customers.FirstOrDefault();
-                if (customer != null)
-                {
-                    customer.login = "petrov_aga";
-                    context.SaveChanges();
-                }
-            }
-            using (var context = new InternetContext())
-            {
-                var customer = context.customers.FirstOrDefault();
-                if (customer != null)
-                {
-                    context.customers.Remove(customer);
-                    context.SaveChanges();
-                }
-            }
         }
         public void EmployeeCrud()
         {

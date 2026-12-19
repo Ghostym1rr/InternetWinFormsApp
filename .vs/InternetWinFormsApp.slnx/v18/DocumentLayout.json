@@ -1,73 +1,73 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\",
+  "WorkspaceRootPath": "D:\\test\\InternetWinFormsApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\data\\internetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\internetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\internetwinformsapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\internetwinformsapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\internetwinformsapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\internetwinformsapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|D:\\test\\InternetWinFormsApp\\internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|D:\\test\\InternetWinFormsApp\\internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|D:\\test\\InternetWinFormsApp\\internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\data\\internetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\internetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\internetwinformsapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\internetwinformsapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\internetwinformsapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\internetwinformsapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formcustomeradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\migrations\\20261216113059_loginist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\migrations\\20261216113059_loginist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\migrations\\20261216113059_loginist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|c:\\users\\andrey\\source\\repos\\internetwinformsapp\\internetwinformsapp\\data\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|d:\\test\\internetwinformsapp\\internetwinformsapp\\data\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD499941-ACD5-4CA2-4FE5-E9C5510F7632}|InternetWinFormsApp\\InternetWinFormsApp.csproj|solutionrelative:internetwinformsapp\\data\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -78,15 +78,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\Form1.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "InternetWinFormsApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T16:18:24.5Z",
@@ -96,12 +96,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs",
+              "RelativeDocumentMoniker": "InternetWinFormsApp\\Form1.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs",
+              "RelativeToolTip": "InternetWinFormsApp\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:59:33.347Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "FormAbout.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\FormAbout.cs",
               "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "RelativeToolTip": "InternetWinFormsApp\\FormAbout.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T14:03:11.346Z",
               "IsPinned": true,
@@ -109,12 +123,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "FormCustomerAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\FormCustomerAdd.cs",
               "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "RelativeToolTip": "InternetWinFormsApp\\FormCustomerAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T16:44:01.179Z",
               "IsPinned": true,
@@ -122,25 +135,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs",
-              "RelativeDocumentMoniker": "InternetWinFormsApp\\Form1.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.cs",
-              "RelativeToolTip": "InternetWinFormsApp\\Form1.cs",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAuwIgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T10:59:33.347Z",
-              "IsPinned": true,
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "InternetWinFormsApp",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\InternetWinFormsApp.csproj",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
               "RelativeToolTip": "InternetWinFormsApp\\InternetWinFormsApp.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-18T07:18:42.678Z",
@@ -150,9 +149,9 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "FormAbout.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\FormAbout.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\FormAbout.cs",
               "RelativeToolTip": "InternetWinFormsApp\\FormAbout.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAA8wBoAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -161,11 +160,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "InternetWinFormsApp",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\InternetWinFormsApp.csproj",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\InternetWinFormsApp.csproj",
               "RelativeToolTip": "InternetWinFormsApp\\InternetWinFormsApp.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -174,11 +173,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "InternetContext.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\InternetContext.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\InternetContext.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\InternetContext.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\InternetContext.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\InternetContext.cs",
               "RelativeToolTip": "InternetWinFormsApp\\data\\InternetContext.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -187,11 +186,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "FormCustomerAdd.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\FormCustomerAdd.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\FormCustomerAdd.cs",
               "RelativeToolTip": "InternetWinFormsApp\\FormCustomerAdd.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -202,9 +201,9 @@
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.Designer.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.Designer.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Form1.Designer.cs",
               "RelativeToolTip": "InternetWinFormsApp\\Form1.Designer.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAkwBYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -214,11 +213,25 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Customer.cs",
+              "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\Customer.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Customer.cs",
+              "RelativeToolTip": "InternetWinFormsApp\\data\\Customer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:30:40.806Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 10,
               "Title": "Resources.resx",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Properties\\Resources.resx",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Properties\\Resources.resx",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\Properties\\Resources.resx",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Properties\\Resources.resx",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Properties\\Resources.resx",
               "RelativeToolTip": "InternetWinFormsApp\\Properties\\Resources.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
               "WhenOpened": "2026-12-17T15:54:42.469Z",
@@ -226,24 +239,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Customer.cs",
-              "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\Customer.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Customer.cs",
-              "RelativeToolTip": "InternetWinFormsApp\\data\\Customer.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T16:30:40.806Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 13,
               "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Product.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Product.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\Product.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Product.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Product.cs",
               "RelativeToolTip": "InternetWinFormsApp\\data\\Product.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAmwA4AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -254,9 +254,9 @@
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "20261216113059_Loginist.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Migrations\\20261216113059_Loginist.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Migrations\\20261216113059_Loginist.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\Migrations\\20261216113059_Loginist.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\Migrations\\20261216113059_Loginist.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\Migrations\\20261216113059_Loginist.cs",
               "RelativeToolTip": "InternetWinFormsApp\\Migrations\\20261216113059_Loginist.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -267,9 +267,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "Orderitem.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Orderitem.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Orderitem.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\Orderitem.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Orderitem.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Orderitem.cs",
               "RelativeToolTip": "InternetWinFormsApp\\data\\Orderitem.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAIwA4AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -280,9 +280,9 @@
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Order.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Order.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\Order.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Order.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Order.cs",
               "RelativeToolTip": "InternetWinFormsApp\\data\\Order.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAowA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -293,9 +293,9 @@
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Employee.cs",
+              "DocumentMoniker": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Employee.cs",
               "RelativeDocumentMoniker": "InternetWinFormsApp\\data\\Employee.cs",
-              "ToolTip": "C:\\Users\\Andrey\\source\\repos\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Employee.cs",
+              "ToolTip": "D:\\test\\InternetWinFormsApp\\InternetWinFormsApp\\data\\Employee.cs",
               "RelativeToolTip": "InternetWinFormsApp\\data\\Employee.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAwBAAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

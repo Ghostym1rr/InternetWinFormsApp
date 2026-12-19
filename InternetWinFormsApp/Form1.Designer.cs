@@ -177,7 +177,7 @@
             // выйтиToolStripMenuItem
             // 
             выйтиToolStripMenuItem.Name = "выйтиToolStripMenuItem";
-            выйтиToolStripMenuItem.Size = new Size(180, 22);
+            выйтиToolStripMenuItem.Size = new Size(109, 22);
             выйтиToolStripMenuItem.Text = "Выход";
             выйтиToolStripMenuItem.Click += выйтиToolStripMenuItem_Click;
             // 
@@ -834,7 +834,7 @@
             tabPage0rderItem.Name = "tabPage0rderItem";
             tabPage0rderItem.Size = new Size(1268, 292);
             tabPage0rderItem.TabIndex = 4;
-            tabPage0rderItem.Text = "элемент заказа";
+            tabPage0rderItem.Text = "Позиции заказа";
             tabPage0rderItem.UseVisualStyleBackColor = true;
             // 
             // button8
