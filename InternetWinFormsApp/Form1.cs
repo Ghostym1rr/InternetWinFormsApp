@@ -7,7 +7,7 @@ namespace InternetWinFormsApp
     public partial class Form1 : Form
     {
         private InternetContext _context;
-        
+
         public Form1()
         {
             InitializeComponent();
@@ -18,7 +18,7 @@ namespace InternetWinFormsApp
             ProductCrud();
             OrderitemCrud();
             LoadCustomer();
-            
+
 
             var employee = _context.employees.ToList();
             employeeBindingSource.DataSource = employee;
@@ -89,7 +89,29 @@ namespace InternetWinFormsApp
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
+            var row = e.RowIndex;
+            var column = e.ColumnIndex;
 
+            var columnid = dataGridViewCustomer.Columns["idDataGridViewTextBoxColumn"]?.Index ?? 0;
+            var columnDelete = dataGridViewCustomer.Columns["Удалить"]?.Index;
+            var columnEdit = dataGridViewCustomer.Columns["Редактировать"]?.Index;
+            var Customerid = (int)dataGridViewCustomer.Rows[row].Cells[columnid].Value;
+            if (column == columnDelete)
+            {
+                
+
+                var customer = _context.customers
+                    .Where(x => x.id == Customerid)
+                    .ExecuteDelete();
+            }
+            LoadCustomer();
+            if (column == columnEdit)
+            {
+                var form = new FormCustomerEdit(_context, Customerid);
+                form.ShowDialog();
+
+                LoadCustomer();
+            }
         }
 
         private void buttonadd_Click(object sender, EventArgs e)
@@ -121,7 +143,7 @@ namespace InternetWinFormsApp
             var query = _context.customers.AsQueryable();
             if (!string.IsNullOrWhiteSpace(textBoxLastname.Text))
             {
-                query = query.Where(x => x.last_name ==  textBoxLastname.Text);
+                query = query.Where(x => x.last_name == textBoxLastname.Text);
             }
             if (!string.IsNullOrWhiteSpace(textBoxFirstname.Text))
             {
@@ -129,6 +151,11 @@ namespace InternetWinFormsApp
             }
             var customers = query.ToList();
             customerBindingSource1.DataSource = customers;
+        }
+
+        private void buttonSave_Click(object sender, EventArgs e)
+        {
+            _context.SaveChanges();
         }
     }
 }

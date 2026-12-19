@@ -121,6 +121,7 @@
             Column6 = new DataGridViewLinkColumn();
             Column7 = new DataGridViewButtonColumn();
             orderitemBindingSource = new BindingSource(components);
+            buttonSave = new Button();
             idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             lastnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             firstnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
@@ -130,7 +131,7 @@
             emailDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             loginDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             passwordhashDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            Column1 = new DataGridViewLinkColumn();
+            Редактировать = new DataGridViewLinkColumn();
             Удалить = new DataGridViewButtonColumn();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewCustomer).BeginInit();
@@ -199,7 +200,7 @@
             // 
             dataGridViewCustomer.AutoGenerateColumns = false;
             dataGridViewCustomer.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCustomer.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn, lastnameDataGridViewTextBoxColumn, firstnameDataGridViewTextBoxColumn, middlenameDataGridViewTextBoxColumn, birthdateDataGridViewTextBoxColumn, addressDataGridViewTextBoxColumn, emailDataGridViewTextBoxColumn, loginDataGridViewTextBoxColumn, passwordhashDataGridViewTextBoxColumn, Column1, Удалить });
+            dataGridViewCustomer.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn, lastnameDataGridViewTextBoxColumn, firstnameDataGridViewTextBoxColumn, middlenameDataGridViewTextBoxColumn, birthdateDataGridViewTextBoxColumn, addressDataGridViewTextBoxColumn, emailDataGridViewTextBoxColumn, loginDataGridViewTextBoxColumn, passwordhashDataGridViewTextBoxColumn, Редактировать, Удалить });
             dataGridViewCustomer.DataSource = customerBindingSource1;
             dataGridViewCustomer.Location = new Point(6, 3);
             dataGridViewCustomer.Name = "dataGridViewCustomer";
@@ -902,6 +903,16 @@
             // 
             orderitemBindingSource.DataSource = typeof(data.Orderitem);
             // 
+            // buttonSave
+            // 
+            buttonSave.Location = new Point(959, 354);
+            buttonSave.Name = "buttonSave";
+            buttonSave.Size = new Size(88, 26);
+            buttonSave.TabIndex = 19;
+            buttonSave.Text = "Сохранить";
+            buttonSave.UseVisualStyleBackColor = true;
+            buttonSave.Click += buttonSave_Click;
+            // 
             // idDataGridViewTextBoxColumn
             // 
             idDataGridViewTextBoxColumn.DataPropertyName = "id";
@@ -965,19 +976,19 @@
             passwordhashDataGridViewTextBoxColumn.HeaderText = "Пароль";
             passwordhashDataGridViewTextBoxColumn.Name = "passwordhashDataGridViewTextBoxColumn";
             // 
-            // Column1
+            // Редактировать
             // 
-            Column1.DataPropertyName = "id";
-            Column1.HeaderText = "Редактировать";
-            Column1.Name = "Column1";
-            Column1.Resizable = DataGridViewTriState.True;
-            Column1.SortMode = DataGridViewColumnSortMode.Automatic;
-            Column1.Text = "Редактировать";
-            Column1.UseColumnTextForLinkValue = true;
+            Редактировать.DataPropertyName = "id";
+            Редактировать.HeaderText = "Редактировать";
+            Редактировать.Name = "Редактировать";
+            Редактировать.Resizable = DataGridViewTriState.True;
+            Редактировать.SortMode = DataGridViewColumnSortMode.Automatic;
+            Редактировать.Text = "Редактировать";
+            Редактировать.UseColumnTextForLinkValue = true;
             // 
             // Удалить
             // 
-            Удалить.DataPropertyName = "id";
+            Удалить.DataPropertyName = "ActionDelete";
             Удалить.HeaderText = "Удалить";
             Удалить.Name = "Удалить";
             Удалить.Text = "Удалить";
@@ -987,7 +998,8 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1300, 369);
+            ClientSize = new Size(1300, 395);
+            Controls.Add(buttonSave);
             Controls.Add(tabpage);
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
@@ -1120,6 +1132,7 @@
         private DataGridViewTextBoxColumn createdatDataGridViewTextBoxColumn;
         private DataGridViewLinkColumn Column8;
         private DataGridViewButtonColumn Column9;
+        private Button buttonSave;
         private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn lastnameDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn firstnameDataGridViewTextBoxColumn;
@@ -1129,7 +1142,7 @@
         private DataGridViewTextBoxColumn emailDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn loginDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn passwordhashDataGridViewTextBoxColumn;
-        private DataGridViewLinkColumn Column1;
+        private DataGridViewLinkColumn Редактировать;
         private DataGridViewButtonColumn Удалить;
     }
 }

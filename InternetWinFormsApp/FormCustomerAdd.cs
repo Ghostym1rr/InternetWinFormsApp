@@ -35,12 +35,19 @@ namespace InternetWinFormsApp
 
         private void buttonSave_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrWhiteSpace(textBoxlastname.Text))
+            {
+                MessageBox.Show("Введите фамилию");
+                return;
+            }
             var customers = new Customer
             {
                 last_name = textBoxlastname.Text,
                 first_name = textBoxfirstname.Text,
                 middle_name = textBoxmiddlename.Text,
-                birthdate = DateTime.Parse(textBoxbirthdate.Text),
+                birthdate = string.IsNullOrWhiteSpace(textBoxbirthdate.Text)
+    ? DateTime.MinValue
+    : DateTime.Parse(textBoxbirthdate.Text),
                 address = textboxaddress.Text,
                 email = textBoxemail.Text,
                 login = textBoxlogin.Text,

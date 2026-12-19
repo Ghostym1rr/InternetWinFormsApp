@@ -1,6 +1,7 @@
 ﻿namespace InternetWinFormsApp
 {
     partial class FormCustomerAdd
+
     {
         /// <summary>
         /// Required designer variable.
