@@ -35,6 +35,17 @@
             справкаToolStripMenuItem = new ToolStripMenuItem();
             оПрограммеToolStripMenuItem = new ToolStripMenuItem();
             dataGridViewCustomer = new DataGridView();
+            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            lastnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            firstnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            middlenameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            birthdateDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            addressDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            emailDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            loginDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            passwordhashDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            Редактировать = new DataGridViewLinkColumn();
+            Удалить = new DataGridViewButtonColumn();
             customerBindingSource1 = new BindingSource(components);
             customerBindingSource = new BindingSource(components);
             buttonadd = new Button();
@@ -122,17 +133,7 @@
             Column7 = new DataGridViewButtonColumn();
             orderitemBindingSource = new BindingSource(components);
             buttonSave = new Button();
-            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            lastnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            firstnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            middlenameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            birthdateDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            addressDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            emailDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            loginDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            passwordhashDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            Редактировать = new DataGridViewLinkColumn();
-            Удалить = new DataGridViewButtonColumn();
+            графикиToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewCustomer).BeginInit();
             ((System.ComponentModel.ISupportInitialize)customerBindingSource1).BeginInit();
@@ -160,7 +161,7 @@
             // 
             // menuStrip1
             // 
-            menuStrip1.Items.AddRange(new ToolStripItem[] { файлToolStripMenuItem, справкаToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { файлToolStripMenuItem, графикиToolStripMenuItem, справкаToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(1300, 24);
@@ -207,6 +208,87 @@
             dataGridViewCustomer.Size = new Size(1036, 277);
             dataGridViewCustomer.TabIndex = 10;
             dataGridViewCustomer.CellContentClick += dataGridView1_CellContentClick;
+            // 
+            // idDataGridViewTextBoxColumn
+            // 
+            idDataGridViewTextBoxColumn.DataPropertyName = "id";
+            idDataGridViewTextBoxColumn.HeaderText = "id";
+            idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
+            idDataGridViewTextBoxColumn.Width = 30;
+            // 
+            // lastnameDataGridViewTextBoxColumn
+            // 
+            lastnameDataGridViewTextBoxColumn.DataPropertyName = "last_name";
+            lastnameDataGridViewTextBoxColumn.FillWeight = 80F;
+            lastnameDataGridViewTextBoxColumn.HeaderText = "Фамилия";
+            lastnameDataGridViewTextBoxColumn.Name = "lastnameDataGridViewTextBoxColumn";
+            // 
+            // firstnameDataGridViewTextBoxColumn
+            // 
+            firstnameDataGridViewTextBoxColumn.DataPropertyName = "first_name";
+            firstnameDataGridViewTextBoxColumn.HeaderText = "Имя";
+            firstnameDataGridViewTextBoxColumn.Name = "firstnameDataGridViewTextBoxColumn";
+            firstnameDataGridViewTextBoxColumn.Width = 60;
+            // 
+            // middlenameDataGridViewTextBoxColumn
+            // 
+            middlenameDataGridViewTextBoxColumn.DataPropertyName = "middle_name";
+            middlenameDataGridViewTextBoxColumn.FillWeight = 80F;
+            middlenameDataGridViewTextBoxColumn.HeaderText = "Отчество";
+            middlenameDataGridViewTextBoxColumn.Name = "middlenameDataGridViewTextBoxColumn";
+            // 
+            // birthdateDataGridViewTextBoxColumn
+            // 
+            birthdateDataGridViewTextBoxColumn.DataPropertyName = "birthdate";
+            birthdateDataGridViewTextBoxColumn.FillWeight = 120F;
+            birthdateDataGridViewTextBoxColumn.HeaderText = "Дата рождения";
+            birthdateDataGridViewTextBoxColumn.Name = "birthdateDataGridViewTextBoxColumn";
+            // 
+            // addressDataGridViewTextBoxColumn
+            // 
+            addressDataGridViewTextBoxColumn.DataPropertyName = "address";
+            addressDataGridViewTextBoxColumn.FillWeight = 60F;
+            addressDataGridViewTextBoxColumn.HeaderText = "Адрес";
+            addressDataGridViewTextBoxColumn.Name = "addressDataGridViewTextBoxColumn";
+            // 
+            // emailDataGridViewTextBoxColumn
+            // 
+            emailDataGridViewTextBoxColumn.DataPropertyName = "email";
+            emailDataGridViewTextBoxColumn.FillWeight = 60F;
+            emailDataGridViewTextBoxColumn.HeaderText = "Почта";
+            emailDataGridViewTextBoxColumn.Name = "emailDataGridViewTextBoxColumn";
+            // 
+            // loginDataGridViewTextBoxColumn
+            // 
+            loginDataGridViewTextBoxColumn.DataPropertyName = "login";
+            loginDataGridViewTextBoxColumn.FillWeight = 60F;
+            loginDataGridViewTextBoxColumn.HeaderText = "Логин";
+            loginDataGridViewTextBoxColumn.Name = "loginDataGridViewTextBoxColumn";
+            // 
+            // passwordhashDataGridViewTextBoxColumn
+            // 
+            passwordhashDataGridViewTextBoxColumn.DataPropertyName = "password_hash";
+            passwordhashDataGridViewTextBoxColumn.FillWeight = 60F;
+            passwordhashDataGridViewTextBoxColumn.HeaderText = "Пароль";
+            passwordhashDataGridViewTextBoxColumn.Name = "passwordhashDataGridViewTextBoxColumn";
+            // 
+            // Редактировать
+            // 
+            Редактировать.DataPropertyName = "id";
+            Редактировать.HeaderText = "Редактировать";
+            Редактировать.Name = "Редактировать";
+            Редактировать.Resizable = DataGridViewTriState.True;
+            Редактировать.SortMode = DataGridViewColumnSortMode.Automatic;
+            Редактировать.Text = "Редактировать";
+            Редактировать.UseColumnTextForLinkValue = true;
+            // 
+            // Удалить
+            // 
+            Удалить.DataPropertyName = "ActionDelete";
+            Удалить.HeaderText = "Удалить";
+            Удалить.Name = "Удалить";
+            Удалить.Text = "Удалить";
+            Удалить.UseColumnTextForButtonValue = true;
             // 
             // customerBindingSource1
             // 
@@ -913,86 +995,12 @@
             buttonSave.UseVisualStyleBackColor = true;
             buttonSave.Click += buttonSave_Click;
             // 
-            // idDataGridViewTextBoxColumn
+            // графикиToolStripMenuItem
             // 
-            idDataGridViewTextBoxColumn.DataPropertyName = "id";
-            idDataGridViewTextBoxColumn.HeaderText = "id";
-            idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
-            idDataGridViewTextBoxColumn.Width = 30;
-            // 
-            // lastnameDataGridViewTextBoxColumn
-            // 
-            lastnameDataGridViewTextBoxColumn.DataPropertyName = "last_name";
-            lastnameDataGridViewTextBoxColumn.FillWeight = 80F;
-            lastnameDataGridViewTextBoxColumn.HeaderText = "Фамилия";
-            lastnameDataGridViewTextBoxColumn.Name = "lastnameDataGridViewTextBoxColumn";
-            // 
-            // firstnameDataGridViewTextBoxColumn
-            // 
-            firstnameDataGridViewTextBoxColumn.DataPropertyName = "first_name";
-            firstnameDataGridViewTextBoxColumn.HeaderText = "Имя";
-            firstnameDataGridViewTextBoxColumn.Name = "firstnameDataGridViewTextBoxColumn";
-            firstnameDataGridViewTextBoxColumn.Width = 60;
-            // 
-            // middlenameDataGridViewTextBoxColumn
-            // 
-            middlenameDataGridViewTextBoxColumn.DataPropertyName = "middle_name";
-            middlenameDataGridViewTextBoxColumn.FillWeight = 80F;
-            middlenameDataGridViewTextBoxColumn.HeaderText = "Отчество";
-            middlenameDataGridViewTextBoxColumn.Name = "middlenameDataGridViewTextBoxColumn";
-            // 
-            // birthdateDataGridViewTextBoxColumn
-            // 
-            birthdateDataGridViewTextBoxColumn.DataPropertyName = "birthdate";
-            birthdateDataGridViewTextBoxColumn.FillWeight = 120F;
-            birthdateDataGridViewTextBoxColumn.HeaderText = "Дата рождения";
-            birthdateDataGridViewTextBoxColumn.Name = "birthdateDataGridViewTextBoxColumn";
-            // 
-            // addressDataGridViewTextBoxColumn
-            // 
-            addressDataGridViewTextBoxColumn.DataPropertyName = "address";
-            addressDataGridViewTextBoxColumn.FillWeight = 60F;
-            addressDataGridViewTextBoxColumn.HeaderText = "Адрес";
-            addressDataGridViewTextBoxColumn.Name = "addressDataGridViewTextBoxColumn";
-            // 
-            // emailDataGridViewTextBoxColumn
-            // 
-            emailDataGridViewTextBoxColumn.DataPropertyName = "email";
-            emailDataGridViewTextBoxColumn.FillWeight = 60F;
-            emailDataGridViewTextBoxColumn.HeaderText = "Почта";
-            emailDataGridViewTextBoxColumn.Name = "emailDataGridViewTextBoxColumn";
-            // 
-            // loginDataGridViewTextBoxColumn
-            // 
-            loginDataGridViewTextBoxColumn.DataPropertyName = "login";
-            loginDataGridViewTextBoxColumn.FillWeight = 60F;
-            loginDataGridViewTextBoxColumn.HeaderText = "Логин";
-            loginDataGridViewTextBoxColumn.Name = "loginDataGridViewTextBoxColumn";
-            // 
-            // passwordhashDataGridViewTextBoxColumn
-            // 
-            passwordhashDataGridViewTextBoxColumn.DataPropertyName = "password_hash";
-            passwordhashDataGridViewTextBoxColumn.FillWeight = 60F;
-            passwordhashDataGridViewTextBoxColumn.HeaderText = "Пароль";
-            passwordhashDataGridViewTextBoxColumn.Name = "passwordhashDataGridViewTextBoxColumn";
-            // 
-            // Редактировать
-            // 
-            Редактировать.DataPropertyName = "id";
-            Редактировать.HeaderText = "Редактировать";
-            Редактировать.Name = "Редактировать";
-            Редактировать.Resizable = DataGridViewTriState.True;
-            Редактировать.SortMode = DataGridViewColumnSortMode.Automatic;
-            Редактировать.Text = "Редактировать";
-            Редактировать.UseColumnTextForLinkValue = true;
-            // 
-            // Удалить
-            // 
-            Удалить.DataPropertyName = "ActionDelete";
-            Удалить.HeaderText = "Удалить";
-            Удалить.Name = "Удалить";
-            Удалить.Text = "Удалить";
-            Удалить.UseColumnTextForButtonValue = true;
+            графикиToolStripMenuItem.Name = "графикиToolStripMenuItem";
+            графикиToolStripMenuItem.Size = new Size(67, 20);
+            графикиToolStripMenuItem.Text = "Графики";
+            графикиToolStripMenuItem.Click += графикиToolStripMenuItem_Click;
             // 
             // Form1
             // 
@@ -1144,5 +1152,6 @@
         private DataGridViewTextBoxColumn passwordhashDataGridViewTextBoxColumn;
         private DataGridViewLinkColumn Редактировать;
         private DataGridViewButtonColumn Удалить;
+        private ToolStripMenuItem графикиToolStripMenuItem;
     }
 }

@@ -98,7 +98,7 @@ namespace InternetWinFormsApp
             var Customerid = (int)dataGridViewCustomer.Rows[row].Cells[columnid].Value;
             if (column == columnDelete)
             {
-                
+
 
                 var customer = _context.customers
                     .Where(x => x.id == Customerid)
@@ -156,6 +156,12 @@ namespace InternetWinFormsApp
         private void buttonSave_Click(object sender, EventArgs e)
         {
             _context.SaveChanges();
+        }
+
+        private void графикиToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var form = new FormChart();
+            form.Show();
         }
     }
 }
