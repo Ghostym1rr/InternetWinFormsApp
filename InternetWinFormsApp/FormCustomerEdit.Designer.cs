@@ -222,6 +222,7 @@
             Controls.Add(buttonSave);
             Name = "FormCustomerEdit";
             Text = "Редактирование покупателя";
+            Load += FormCustomerEdit_Load;
             ResumeLayout(false);
             PerformLayout();
         }

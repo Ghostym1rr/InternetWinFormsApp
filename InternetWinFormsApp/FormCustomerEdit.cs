@@ -115,6 +115,11 @@ namespace InternetWinFormsApp
         {
 
         }
+
+        private void FormCustomerEdit_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 

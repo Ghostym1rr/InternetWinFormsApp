@@ -32,8 +32,10 @@
             menuStrip1 = new MenuStrip();
             файлToolStripMenuItem = new ToolStripMenuItem();
             выйтиToolStripMenuItem = new ToolStripMenuItem();
+            графикиToolStripMenuItem = new ToolStripMenuItem();
             справкаToolStripMenuItem = new ToolStripMenuItem();
             оПрограммеToolStripMenuItem = new ToolStripMenuItem();
+            отчётПоПокупателямToolStripMenuItem = new ToolStripMenuItem();
             dataGridViewCustomer = new DataGridView();
             idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             lastnameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
@@ -84,13 +86,6 @@
             textBox6 = new TextBox();
             label6 = new Label();
             dataGridView2 = new DataGridView();
-            idDataGridViewTextBoxColumn2 = new DataGridViewTextBoxColumn();
-            nameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            manufacturerDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            specsDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            priceDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            Column4 = new DataGridViewLinkColumn();
-            Column5 = new DataGridViewButtonColumn();
             productBindingSource = new BindingSource(components);
             tabPageOrder = new TabPage();
             button6 = new Button();
@@ -133,7 +128,14 @@
             Column7 = new DataGridViewButtonColumn();
             orderitemBindingSource = new BindingSource(components);
             buttonSave = new Button();
-            графикиToolStripMenuItem = new ToolStripMenuItem();
+            idDataGridViewTextBoxColumn2 = new DataGridViewTextBoxColumn();
+            nameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            manufacturerDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            specsDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            priceDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            Column1 = new DataGridViewTextBoxColumn();
+            Column4 = new DataGridViewLinkColumn();
+            Column5 = new DataGridViewButtonColumn();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewCustomer).BeginInit();
             ((System.ComponentModel.ISupportInitialize)customerBindingSource1).BeginInit();
@@ -161,7 +163,7 @@
             // 
             // menuStrip1
             // 
-            menuStrip1.Items.AddRange(new ToolStripItem[] { файлToolStripMenuItem, графикиToolStripMenuItem, справкаToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { файлToolStripMenuItem, графикиToolStripMenuItem, справкаToolStripMenuItem, отчётПоПокупателямToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(1300, 24);
@@ -183,6 +185,13 @@
             выйтиToolStripMenuItem.Text = "Выход";
             выйтиToolStripMenuItem.Click += выйтиToolStripMenuItem_Click;
             // 
+            // графикиToolStripMenuItem
+            // 
+            графикиToolStripMenuItem.Name = "графикиToolStripMenuItem";
+            графикиToolStripMenuItem.Size = new Size(67, 20);
+            графикиToolStripMenuItem.Text = "Графики";
+            графикиToolStripMenuItem.Click += графикиToolStripMenuItem_Click;
+            // 
             // справкаToolStripMenuItem
             // 
             справкаToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { оПрограммеToolStripMenuItem });
@@ -196,6 +205,13 @@
             оПрограммеToolStripMenuItem.Size = new Size(149, 22);
             оПрограммеToolStripMenuItem.Text = "О программе";
             оПрограммеToolStripMenuItem.Click += оПрограммеToolStripMenuItem_Click;
+            // 
+            // отчётПоПокупателямToolStripMenuItem
+            // 
+            отчётПоПокупателямToolStripMenuItem.Name = "отчётПоПокупателямToolStripMenuItem";
+            отчётПоПокупателямToolStripMenuItem.Size = new Size(117, 20);
+            отчётПоПокупателямToolStripMenuItem.Text = "Отчёт по товарам";
+            отчётПоПокупателямToolStripMenuItem.Click += отчётПоПокупателямToolStripMenuItem_Click;
             // 
             // dataGridViewCustomer
             // 
@@ -568,6 +584,7 @@
             button5.TabIndex = 18;
             button5.Text = "Добавить";
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // groupBox3
             // 
@@ -618,58 +635,12 @@
             // 
             dataGridView2.AutoGenerateColumns = false;
             dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn2, nameDataGridViewTextBoxColumn, manufacturerDataGridViewTextBoxColumn, specsDataGridViewTextBoxColumn, priceDataGridViewTextBoxColumn, Column4, Column5 });
+            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn2, nameDataGridViewTextBoxColumn, manufacturerDataGridViewTextBoxColumn, specsDataGridViewTextBoxColumn, priceDataGridViewTextBoxColumn, Column1, Column4, Column5 });
             dataGridView2.DataSource = productBindingSource;
             dataGridView2.Location = new Point(6, 6);
             dataGridView2.Name = "dataGridView2";
             dataGridView2.Size = new Size(1034, 115);
             dataGridView2.TabIndex = 0;
-            // 
-            // idDataGridViewTextBoxColumn2
-            // 
-            idDataGridViewTextBoxColumn2.DataPropertyName = "id";
-            idDataGridViewTextBoxColumn2.HeaderText = "id";
-            idDataGridViewTextBoxColumn2.Name = "idDataGridViewTextBoxColumn2";
-            // 
-            // nameDataGridViewTextBoxColumn
-            // 
-            nameDataGridViewTextBoxColumn.DataPropertyName = "name";
-            nameDataGridViewTextBoxColumn.HeaderText = "Название";
-            nameDataGridViewTextBoxColumn.Name = "nameDataGridViewTextBoxColumn";
-            // 
-            // manufacturerDataGridViewTextBoxColumn
-            // 
-            manufacturerDataGridViewTextBoxColumn.DataPropertyName = "manufacturer";
-            manufacturerDataGridViewTextBoxColumn.HeaderText = "Производитель";
-            manufacturerDataGridViewTextBoxColumn.Name = "manufacturerDataGridViewTextBoxColumn";
-            // 
-            // specsDataGridViewTextBoxColumn
-            // 
-            specsDataGridViewTextBoxColumn.DataPropertyName = "specs";
-            specsDataGridViewTextBoxColumn.HeaderText = "Характеристики";
-            specsDataGridViewTextBoxColumn.Name = "specsDataGridViewTextBoxColumn";
-            // 
-            // priceDataGridViewTextBoxColumn
-            // 
-            priceDataGridViewTextBoxColumn.DataPropertyName = "price";
-            priceDataGridViewTextBoxColumn.HeaderText = "Цена";
-            priceDataGridViewTextBoxColumn.Name = "priceDataGridViewTextBoxColumn";
-            // 
-            // Column4
-            // 
-            Column4.DataPropertyName = "id";
-            Column4.HeaderText = "Редактировать";
-            Column4.Name = "Column4";
-            Column4.Text = "Редактировать";
-            Column4.UseColumnTextForLinkValue = true;
-            // 
-            // Column5
-            // 
-            Column5.DataPropertyName = "id";
-            Column5.HeaderText = "Удалить";
-            Column5.Name = "Column5";
-            Column5.Text = "Удалить";
-            Column5.UseColumnTextForButtonValue = true;
             // 
             // productBindingSource
             // 
@@ -995,12 +966,57 @@
             buttonSave.UseVisualStyleBackColor = true;
             buttonSave.Click += buttonSave_Click;
             // 
-            // графикиToolStripMenuItem
+            // idDataGridViewTextBoxColumn2
             // 
-            графикиToolStripMenuItem.Name = "графикиToolStripMenuItem";
-            графикиToolStripMenuItem.Size = new Size(67, 20);
-            графикиToolStripMenuItem.Text = "Графики";
-            графикиToolStripMenuItem.Click += графикиToolStripMenuItem_Click;
+            idDataGridViewTextBoxColumn2.DataPropertyName = "id";
+            idDataGridViewTextBoxColumn2.HeaderText = "id";
+            idDataGridViewTextBoxColumn2.Name = "idDataGridViewTextBoxColumn2";
+            // 
+            // nameDataGridViewTextBoxColumn
+            // 
+            nameDataGridViewTextBoxColumn.DataPropertyName = "name";
+            nameDataGridViewTextBoxColumn.HeaderText = "Название";
+            nameDataGridViewTextBoxColumn.Name = "nameDataGridViewTextBoxColumn";
+            // 
+            // manufacturerDataGridViewTextBoxColumn
+            // 
+            manufacturerDataGridViewTextBoxColumn.DataPropertyName = "manufacturer";
+            manufacturerDataGridViewTextBoxColumn.HeaderText = "Производитель";
+            manufacturerDataGridViewTextBoxColumn.Name = "manufacturerDataGridViewTextBoxColumn";
+            // 
+            // specsDataGridViewTextBoxColumn
+            // 
+            specsDataGridViewTextBoxColumn.DataPropertyName = "specs";
+            specsDataGridViewTextBoxColumn.HeaderText = "Характеристики";
+            specsDataGridViewTextBoxColumn.Name = "specsDataGridViewTextBoxColumn";
+            // 
+            // priceDataGridViewTextBoxColumn
+            // 
+            priceDataGridViewTextBoxColumn.DataPropertyName = "price";
+            priceDataGridViewTextBoxColumn.HeaderText = "Цена";
+            priceDataGridViewTextBoxColumn.Name = "priceDataGridViewTextBoxColumn";
+            // 
+            // Column1
+            // 
+            Column1.DataPropertyName = "category";
+            Column1.HeaderText = "Категория";
+            Column1.Name = "Column1";
+            // 
+            // Column4
+            // 
+            Column4.DataPropertyName = "id";
+            Column4.HeaderText = "Редактировать";
+            Column4.Name = "Column4";
+            Column4.Text = "Редактировать";
+            Column4.UseColumnTextForLinkValue = true;
+            // 
+            // Column5
+            // 
+            Column5.DataPropertyName = "id";
+            Column5.HeaderText = "Удалить";
+            Column5.Name = "Column5";
+            Column5.Text = "Удалить";
+            Column5.UseColumnTextForButtonValue = true;
             // 
             // Form1
             // 
@@ -1113,13 +1129,6 @@
         private DataGridViewTextBoxColumn pozitionDataGridViewTextBoxColumn;
         private DataGridViewLinkColumn Column2;
         private DataGridViewButtonColumn Column3;
-        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn2;
-        private DataGridViewTextBoxColumn nameDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn manufacturerDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn specsDataGridViewTextBoxColumn;
-        private DataGridViewTextBoxColumn priceDataGridViewTextBoxColumn;
-        private DataGridViewLinkColumn Column4;
-        private DataGridViewButtonColumn Column5;
         private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn4;
         private DataGridViewTextBoxColumn orderidDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn orderDataGridViewTextBoxColumn;
@@ -1153,5 +1162,14 @@
         private DataGridViewLinkColumn Редактировать;
         private DataGridViewButtonColumn Удалить;
         private ToolStripMenuItem графикиToolStripMenuItem;
+        private ToolStripMenuItem отчётПоПокупателямToolStripMenuItem;
+        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn2;
+        private DataGridViewTextBoxColumn nameDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn manufacturerDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn specsDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn priceDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn Column1;
+        private DataGridViewLinkColumn Column4;
+        private DataGridViewButtonColumn Column5;
     }
 }

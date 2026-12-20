@@ -16,5 +16,11 @@
     <Compile Update="FormCustomerEdit.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="FormProductadd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

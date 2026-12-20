@@ -1,5 +1,6 @@
 using InternetWinFormsApp.data;
 using Microsoft.EntityFrameworkCore;
+using SkiaSharp;
 using SQLitePCL;
 
 namespace InternetWinFormsApp
@@ -18,6 +19,7 @@ namespace InternetWinFormsApp
             ProductCrud();
             OrderitemCrud();
             LoadCustomer();
+            LoadProduct();
 
 
             var employee = _context.employees.ToList();
@@ -28,6 +30,11 @@ namespace InternetWinFormsApp
         {
             var customers = _context.customers.ToList();
             customerBindingSource1.DataSource = customers;
+        }
+        private void LoadProduct()
+        {
+            var products = _context.products.ToList();
+            productBindingSource.DataSource = products;
         }
 
         public void CustomerCrud()
@@ -162,6 +169,29 @@ namespace InternetWinFormsApp
         {
             var form = new FormChart();
             form.Show();
+        }
+
+        private void отчётПоПокупателямToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (dataGridViewCustomer.CurrentRow == null)
+            {
+                MessageBox.Show("Выберите товар в таблице");
+                return;
+            }
+
+            var customerId = Convert.ToInt32(
+                dataGridViewCustomer.CurrentRow.Cells["idDataGridViewTextBoxColumn"].Value);
+
+            var form = new FormReport();
+            form.ShowDialog();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            var form = new FormProductadd();
+            form.ShowDialog();
+
+            LoadProduct();
         }
     }
 }
